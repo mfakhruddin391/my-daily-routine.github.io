@@ -1,0 +1,109 @@
+/* Shared style for the landing, food and health pages.
+   Matches gym.html: warm off-white, near-black ink, Archivo 800 + Inter.
+   Each area gets one signal colour: food green, gym orange, health blue. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#f4f3f0,#151515);--card:light-dark(#fff,#222);--ink:light-dark(#141414,#f1efe9);
+  --mute:light-dark(#5d5b57,#a9a6a0);--line:light-dark(#e3e1dc,#34332f);
+  --food:light-dark(#2f8a4c,#5cc27f);--food2:light-dark(#dff1e4,#1d3324);
+  --gym:#e2461b;--gym2:light-dark(#fde5dc,#43221a);
+  --health:light-dark(#2864cc,#6f9ff0);--health2:light-dark(#e0eafb,#1c2840);
+  --acc:var(--gym);--acc2:var(--gym2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+body.food{--acc:var(--food);--acc2:var(--food2)}
+body.health{--acc:var(--health);--acc2:var(--health2)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+a{color:var(--acc)}html{scroll-padding-top:24px}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* top nav */
+.topnav{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--card);font-size:14px;font-weight:600}
+.topnav a{text-decoration:none;color:var(--ink);min-height:32px;display:inline-flex;align-items:center}
+.topnav a:hover,.topnav a[aria-current]{color:var(--acc)}
+.topnav .home{font-family:Archivo,sans-serif;font-weight:800;margin-right:auto}
+
+/* headings */
+.hero h1{font-size:clamp(34px,5vw,56px);font-weight:800}
+.hero p{max-width:66ch;color:var(--mute);margin:12px 0 0;font-size:17px}
+.eyebrow{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);margin-bottom:10px}
+.sec h2{font-size:clamp(26px,3.4vw,38px);font-weight:800}
+.sec .sub{color:var(--mute);margin:8px 0 20px;max-width:70ch}
+.sec+.sec{border-top:1px solid var(--line)}
+
+/* grids and cards */
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.box h3{font-size:19px;margin-bottom:6px}
+.box p{margin:0;color:var(--mute);font-size:15px}
+.box ul{margin:6px 0 0;padding-left:18px;color:var(--mute);font-size:15px}
+.box li+li{margin-top:3px}
+.pill{display:inline-block;background:var(--acc2);border-radius:999px;padding:3px 10px;font-size:13px;font-weight:600;white-space:nowrap;margin:0 4px 6px 0;color:var(--ink)}
+.note{background:var(--acc2);border-radius:12px;padding:12px 16px;font-size:15px;max-width:80ch}
+
+/* meal timeline */
+.day{display:grid;gap:10px}
+.meal{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.meal time{font:800 20px Archivo,sans-serif;color:var(--acc)}
+.meal time small{display:block;font:600 13px Inter,sans-serif;color:var(--mute);margin-top:2px}
+.meal h3{font-size:18px;margin-bottom:4px}
+.meal p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:560px){.meal{grid-template-columns:minmax(0,1fr);gap:4px}}
+
+/* plate diagram */
+.plate-row{display:grid;grid-template-columns:220px minmax(0,1fr);gap:28px;align-items:center}
+.plate-row svg{width:100%;max-width:220px;height:auto}
+@media(max-width:640px){.plate-row{grid-template-columns:minmax(0,1fr)}}
+.legend{display:grid;gap:10px}
+.legend div{display:grid;grid-template-columns:14px minmax(0,1fr);gap:10px;align-items:start}
+.legend i{width:14px;height:14px;border-radius:4px;margin-top:4px}
+.legend b{display:block}.legend span{color:var(--mute);font-size:15px}
+
+/* table */
+.tbl{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
+.tbl th,.tbl td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute);font-weight:600}
+.tbl tr:last-child td{border-bottom:0}
+.tbl td:first-child{font-weight:600;white-space:nowrap}
+.tblwrap{overflow-x:auto;border-radius:14px}
+.tbl.free td:first-child{white-space:normal;font-weight:400}
+.tag{display:inline-block;font-size:12px;font-weight:600;border-radius:6px;padding:2px 8px;white-space:nowrap}
+.tag.good{background:var(--food2);color:var(--food)}
+.tag.ok{background:var(--health2);color:var(--health)}
+.tag.skip{background:var(--line);color:var(--mute)}
+
+/* landing tiles */
+.tiles{display:grid;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:28px}
+@media(max-width:900px){.tiles{grid-template-columns:minmax(0,1fr)}}
+.tile{--c:var(--gym);--c2:var(--gym2);display:flex;flex-direction:column;gap:12px;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:18px;padding:22px 22px 20px;transition:transform .15s,box-shadow .15s}
+.tile.food{--c:var(--food);--c2:var(--food2)}.tile.health{--c:var(--health);--c2:var(--health2)}
+.tile:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgb(0 0 0/.08)}
+.tile:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.tile .ico{width:52px;height:52px;border-radius:14px;background:var(--c2);color:var(--c);display:grid;place-items:center}
+.tile .ico svg{width:28px;height:28px}
+.tile h2{font-size:28px;font-weight:800}
+.tile p{margin:0;color:var(--mute)}
+.tile ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.tile li{background:var(--c2);border-radius:999px;padding:3px 10px;font-size:13px;font-weight:600}
+.tile .go{margin-top:auto;padding-top:6px;font-weight:600;color:var(--c)}
+
+/* goal banner on landing */
+.goal{display:grid;gap:4px;margin-top:24px;padding:18px 22px;border-radius:18px;text-decoration:none;color:var(--ink);background:var(--health2);border:1px solid transparent;--acc:var(--health)}
+.goal b{font:800 clamp(20px,2.6vw,26px) Archivo,sans-serif}
+.goal span{color:var(--mute);font-size:15px}
+.goal .go{color:var(--health);font-weight:600;margin-top:4px}
+.goal:hover{border-color:var(--health)}
+.goal:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+
+/* today strip on landing */
+.today{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+@media(max-width:900px){.today{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:480px){.today{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.slot{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;border-left:4px solid var(--c,var(--line))}
+.slot.f{--c:var(--food)}.slot.g{--c:var(--gym)}.slot.h{--c:var(--health)}
+.slot time{font:800 17px Archivo,sans-serif;display:block}
+.slot span{font-size:14px;color:var(--mute);display:block;line-height:1.35;margin-top:4px}
+
+footer{padding:28px max(5vw,16px) 40px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+footer p{max-width:80ch;margin:0 auto}

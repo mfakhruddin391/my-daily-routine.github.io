@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Plan</title>
+<meta name="description" content="My fat-loss and muscle plan: 70 kg to 57–60 kg, about 1,700 kcal and 120 g protein a day, cholesterol-friendly.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px}
+@media(max-width:800px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.stat small{display:block;font-size:13px;color:var(--mute);font-weight:600}
+.stat b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;margin-top:4px}
+.stat span{font-size:14px;color:var(--mute)}
+.track{position:relative;height:14px;border-radius:999px;background:var(--line);margin:28px 0 8px;overflow:hidden}
+.track i{position:absolute;inset:0 auto 0 0;background:var(--acc);border-radius:999px;transition:width .4s}
+.trackl{display:flex;justify-content:space-between;font-size:14px;color:var(--mute)}
+.log{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px;align-items:start}
+@media(max-width:800px){.log{grid-template-columns:minmax(0,1fr)}}
+.form{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.form label{display:grid;gap:4px;font-size:13px;font-weight:600;color:var(--mute)}
+.form input{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:160px}
+.btn{font:600 15px Inter,sans-serif;background:var(--acc);color:#fff;border:0;border-radius:10px;padding:0 18px;min-height:44px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--mute);border:1px solid var(--line)}
+.weeks td:first-child{font-weight:600}
+.del{background:none;border:0;color:var(--mute);cursor:pointer;font-size:18px;min-width:32px;min-height:32px}
+.empty{color:var(--mute);font-size:15px;margin:0}
+</style>
+</head>
+<body class="health">
+
+<nav class="topnav" aria-label="Site"><a class="home" href="index.html">← My Daily Routine</a><a href="plan.html" aria-current="page">My plan</a><a href="food.html">Food</a><a href="gym.html">Gym</a><a href="health.html">Health</a></nav>
+
+<header class="band hero"><div class="wrap">
+  <span class="eyebrow">My plan · started December 2026</span>
+  <h1>70 kg → 57–60 kg, while building muscle</h1>
+  <p>Lose fat slowly (0.5–0.7 kg a week), lift heavier every week, eat enough protein, and lower my cholesterol on the way.</p>
+  <div class="stats">
+    <div class="stat"><small>Now</small><b>70 kg</b><span>159 cm · BMI 27.7</span></div>
+    <div class="stat"><small>Goal</small><b>57–60 kg</b><span>BMI 22.5–23.7</span></div>
+    <div class="stat"><small>Eat</small><b>~1,700 kcal</b><span>~500 under what I burn</span></div>
+    <div class="stat"><small>Protein</small><b>~120 g</b><span>30 g+ per meal</span></div>
+  </div>
+</div></header>
+
+<section class="band sec" style="padding-top:0"><div class="wrap">
+  <h2>Daily targets</h2>
+  <p class="sub">Male, 28, 159 cm, 70 kg. Resting burn ~1,560 kcal; with 3 gym days and 8–10k steps, ~2,200 kcal a day.</p>
+  <div class="tblwrap"><table class="tbl">
+    <thead><tr><th>Target</th><th>Amount</th><th>Why / how</th></tr></thead>
+    <tbody>
+      <tr><td>Calories</td><td><b>~1,700 kcal</b></td><td>Drop to ~1,600 when I reach about 64 kg.</td></tr>
+      <tr><td>Protein</td><td><b>~120 g</b></td><td>Keeps and builds muscle while dieting. Lean meat, fish, tofu, egg whites, Greek yogurt.</td></tr>
+      <tr><td>Fat</td><td><b>≤ 50 g</b></td><td>Saturated fat <b>under 11 g</b> for cholesterol. Olive or canola oil, nuts, oily fish.</td></tr>
+      <tr><td>Carbs</td><td><b>~190 g</b></td><td>Oats, rice, potato, fruit. Little sugar and no sweet drinks.</td></tr>
+      <tr><td>Fibre</td><td><b>30 g+</b></td><td>Oats, beans and fruit lower LDL directly.</td></tr>
+      <tr><td>Steps</td><td><b>8,000–10,000</b></td><td>Burns more than extra cardio and doesn't hurt recovery.</td></tr>
+      <tr><td>Sleep</td><td><b>7–9 hours</b></td><td>Short sleep means more hunger and more muscle loss.</td></tr>
+    </tbody>
+  </table></div>
+  <p style="margin-top:14px"><a href="food.html">See the full day of meals →</a></p>
+</div></section>
+
+<section class="band sec"><div class="wrap">
+  <h2>Milestones</h2>
+  <p class="sub">Roughly 20–24 weeks. Every 10–12 weeks, take one week at maintenance (~2,000–2,100 kcal) as a break.</p>
+  <div class="day">
+    <div class="meal"><time>Dec 2026<small>Week 0</small></time><div><h3>Start: 70 kg</h3><p>Take a waist measurement and photos. Start Workout A / B / A plus 2 incline walks.</p></div></div>
+    <div class="meal"><time>Jan 2027<small>Week 4</small></time><div><h3>67–68 kg</h3><p>The first drop is partly water. Lifts should already be going up.</p></div></div>
+    <div class="meal"><time>Feb 2027<small>Week 9</small></time><div><h3>~65 kg · switch to 4 gym days</h3><p>Move to Upper / Lower / Upper / Lower and keep 1–2 walks.</p></div></div>
+    <div class="meal"><time>Mar 2027<small>Week 12</small></time><div><h3>~64 kg · cholesterol blood test</h3><p>Repeat the lipid panel. Take a maintenance week, then drop to ~1,600 kcal.</p></div></div>
+    <div class="meal"><time>May–Jun 2027<small>Week 20–24</small></time><div><h3>Goal: 57–60 kg</h3><p>Slowly raise calories to maintenance and keep lifting to build more muscle.</p></div></div>
+  </div>
+</div></section>
+
+<section class="band sec"><div class="wrap">
+  <h2>When to adjust</h2>
+  <p class="sub">Compare <b>weekly averages</b>, never single days. Water and salt move the scale by 1 kg or more day to day.</p>
+  <div class="grid">
+    <div class="box"><h3>Losing 0.5–0.7 kg a week</h3><p>Perfect. Change nothing.</p></div>
+    <div class="box"><h3>No change for 2 weeks</h3><p>Go down 100–150 kcal, or add 2,000 steps a day.</p></div>
+    <div class="box"><h3>Losing more than 1 kg a week</h3><p>Or lifts are dropping: go up to ~1,800 kcal.</p></div>
+    <div class="box"><h3>Scale stuck, waist shrinking</h3><p>Lifts going up too? That's muscle gain. Keep going.</p></div>
+  </div>
+</div></section>
+
+<section class="band sec" id="log"><div class="wrap">
+  <h2>Weigh-in log</h2>
+  <p class="sub">Weigh in every morning after the toilet and before eating. Saved only in this browser on this device.</p>
+  <div class="log">
+    <div class="box">
+      <form class="form" id="f">
+        <label>Date<input type="date" id="d" required></label>
+        <label>Weight (kg)<input type="number" id="w" step="0.1" min="30" max="200" inputmode="decimal" required placeholder="70.0"></label>
+        <button class="btn" type="submit">Add</button>
+      </form>
+      <div class="track" aria-hidden="true"><i id="bar" style="width:0"></i></div>
+      <div class="trackl"><span>70 kg</span><span id="cur">Latest: —</span><span>58.5 kg</span></div>
+    </div>
+    <div>
+      <div id="out"><p class="empty">No weigh-ins yet. Add your first one.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<footer><p>A personal plan, not medical advice. Check with a doctor before changing your diet or starting supplements, especially with high cholesterol.</p></footer>
+
+<script>
+(function(){
+const KEY='mdr-weighins', START=70, GOAL=58.5;
+const load=()=>{try{return JSON.parse(localStorage.getItem(KEY))||[]}catch(e){return []}};
+const save=a=>{try{localStorage.setItem(KEY,JSON.stringify(a))}catch(e){}};
+let data=load();
+const $=id=>document.getElementById(id);
+$('d').valueAsDate=new Date();
+const monday=s=>{const d=new Date(s+'T00:00:00');const k=(d.getDay()+6)%7;d.setDate(d.getDate()-k);const p=n=>String(n).padStart(2,'0');return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())};
+const fmt=s=>new Date(s+'T00:00:00').toLocaleDateString(undefined,{day:'numeric',month:'short',year:'numeric'});
+function render(){
+  data.sort((a,b)=>a.d<b.d?-1:1);
+  if(!data.length){$('out').innerHTML='<p class="empty">No weigh-ins yet. Add your first one.</p>';$('bar').style.width='0';$('cur').textContent='Latest: —';return}
+  const last=data[data.length-1].w;
+  const pct=Math.max(0,Math.min(100,(START-last)/(START-GOAL)*100));
+  $('bar').style.width=pct+'%';$('cur').textContent='Latest: '+last.toFixed(1)+' kg';
+  const wk={};data.forEach(x=>{const m=monday(x.d);(wk[m]=wk[m]||[]).push(x.w)});
+  const keys=Object.keys(wk).sort().reverse();
+  let rows='';
+  const avgs=keys.map(k=>wk[k].reduce((s,v)=>s+v,0)/wk[k].length);
+  keys.forEach((k,i)=>{const a=avgs[i],p=avgs[i+1];const ch=p==null?'—':((a-p>0?'+':'')+(a-p).toFixed(1)+' kg');rows+=`<tr><td>Week of ${fmt(k)}</td><td><b>${a.toFixed(1)} kg</b></td><td>${ch}</td><td>${wk[k].length}</td></tr>`});
+  const recent=data.slice(-7).reverse().map(x=>`<tr><td>${fmt(x.d)}</td><td>${x.w.toFixed(1)} kg</td><td><button class="del" data-d="${x.d}" aria-label="Delete ${fmt(x.d)}">×</button></td></tr>`).join('');
+  $('out').innerHTML=`<div class="tblwrap"><table class="tbl weeks"><thead><tr><th>Week</th><th>Average</th><th>Change</th><th>Days</th></tr></thead><tbody>${rows}</tbody></table></div>
+  <h3 style="font-size:17px;margin:18px 0 8px">Last 7 entries</h3><div class="tblwrap"><table class="tbl"><tbody>${recent}</tbody></table></div>`;
+}
+$('f').addEventListener('submit',e=>{e.preventDefault();const d=$('d').value,w=parseFloat($('w').value);if(!d||!(w>0))return;data=data.filter(x=>x.d!==d);data.push({d,w});save(data);$('w').value='';render()});
+$('out').addEventListener('click',e=>{const b=e.target.closest('.del');if(!b)return;data=data.filter(x=>x.d!==b.dataset.d);save(data);render()});
+render();
+})();
+</script>
+</body>
+</html>
